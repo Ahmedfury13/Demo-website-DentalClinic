@@ -1,0 +1,16 @@
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import App from './App.jsx'
+import { ContentProvider } from './context/ContentContext.jsx'
+import './styles/global.css'
+import './styles/layout.css'
+import './styles/booking.css'
+import './styles/admin.css'
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <ContentProvider>
+      <App />
+    </ContentProvider>
+  </React.StrictMode>
+)

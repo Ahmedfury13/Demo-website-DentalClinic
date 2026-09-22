@@ -1,0 +1,32 @@
+{
+  "clinic": {
+    "name": "XYZ Clinic",
+    "tagline": "Premium Dental Care & Aesthetics",
+    "logo": "",
+    "phone": "+91 98765 43210",
+    "whatsapp": "919876543210",
+    "email": "care@xyzclinic.com",
+    "address": "No. 21, Rue de la Marine, White Town, Puducherry 605001",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=White%20Town%2C%20Puducherry%20605001&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "mapDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=White+Town%2C+Puducherry+605001",
+    "social": {
+      "facebook": "https://facebook.com/xyzclinic",
+      "instagram": "https://instagram.com/xyzclinic",
+      "twitter": "https://x.com/xyzclinic",
+      "youtube": "https://youtube.com/@xyzclinic"
+    },
+    "hours": [
+      { "days": "Monday – Saturday", "time": "9:00 AM – 8:00 PM" },
+      { "days": "Sunday", "time": "10:00 AM – 2:00 PM" }
+    ]
+  },
+  "appointment": {
+    "timeSlots": [
+      "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30",
+      "17:00", "17:30", "18:00", "18:30", "19:00", "19:30", "20:00"
+    ],
+    "closedDays": [0],
+    "maxDaysAhead": 30,
+    "note": "We'll confirm your appointment on WhatsApp within a few minutes during clinic hours."
+  }
+}

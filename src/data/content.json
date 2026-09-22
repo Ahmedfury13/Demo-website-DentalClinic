@@ -1,0 +1,245 @@
+{
+  "hero": {
+    "badge": "Trusted by 12,000+ happy patients",
+    "title": "Premium Dentistry, Crafted Around",
+    "titleAccent": "Your Smile",
+    "description": "At XYZ Clinic, we combine advanced dental technology with gentle, personalised care — so every visit feels comfortable, transparent and completely stress-free.",
+    "image": "/images/hero.jpg",
+    "imageAlt": "A patient receiving gentle, modern dental care at XYZ Clinic",
+    "trustPoints": [
+      { "icon": "shield", "label": "Experienced Doctors" },
+      { "icon": "monitor", "label": "Advanced Technology" },
+      { "icon": "heartPulse", "label": "Patient-Centered Care" },
+      { "icon": "sparkle", "label": "Modern Clinic" }
+    ],
+    "floatingBadge1": { "icon": "award", "value": "15+", "label": "Years of Excellence" },
+    "floatingBadge2": { "icon": "star", "value": "4.9", "label": "2,300+ Google reviews" }
+  },
+  "stats": [
+    { "value": 15, "suffix": "+", "label": "Years of Experience" },
+    { "value": 12000, "suffix": "+", "label": "Happy Patients" },
+    { "value": 8, "suffix": "", "label": "Expert Doctors" },
+    { "value": 6, "suffix": "+", "label": "Modern Treatments" }
+  ],
+  "about": {
+    "eyebrow": "About XYZ Clinic",
+    "title": "A Calm, Modern Space for World-Class Dental Care",
+    "paragraphs": [
+      "XYZ Clinic was founded with a simple belief — dentistry should feel calm, precise and personal. Our clinic pairs specialist doctors with cutting-edge technology in a space designed around your comfort.",
+      "From your first consultation to your final smile reveal, every step is planned together. We take the time to listen, explain every option honestly, and treat you like family."
+    ],
+    "points": [
+      "Specialist-led care across every dental discipline",
+      "Digital 3D imaging & painless laser dentistry",
+      "Internationally certified sterilization protocols",
+      "Transparent pricing with no hidden costs"
+    ],
+    "image": "/images/about.jpg",
+    "imageAlt": "The modern, calming reception lounge at XYZ Clinic",
+    "experienceBadge": { "value": 15, "suffix": "+", "label": "Years of Trust" },
+    "signature": "Dr. Aarthi Raman",
+    "signatureRole": "Founder & Chief Orthodontist"
+  },
+  "treatments": [
+    {
+      "id": "whitening",
+      "icon": "sparkle",
+      "name": "Teeth Whitening",
+      "tagline": "Cosmetic Dentistry",
+      "description": "Professional in-clinic whitening that lifts years of stains in a single visit — safely, comfortably and up to 8 shades brighter.",
+      "image": "/images/tx-whitening.jpg",
+      "price": "₹4,999",
+      "duration": "45–60 min",
+      "popular": true
+    },
+    {
+      "id": "implants",
+      "icon": "implant",
+      "name": "Dental Implants",
+      "tagline": "Restorative Dentistry",
+      "description": "Permanent, natural-looking replacements for missing teeth — placed by our implant specialists using fully guided 3D surgery.",
+      "image": "/images/tx-implant.jpg",
+      "price": "₹18,000",
+      "duration": "1–2 sessions",
+      "popular": true
+    },
+    {
+      "id": "aligners",
+      "icon": "aligner",
+      "name": "Clear Aligners",
+      "tagline": "Orthodontics",
+      "description": "Straighten your smile discreetly with custom clear aligners — removable, comfortable and nearly invisible.",
+      "image": "/images/tx-aligners.jpg",
+      "price": "₹35,000",
+      "duration": "6–18 months",
+      "popular": false
+    },
+    {
+      "id": "root-canal",
+      "icon": "pulse",
+      "name": "Painless Root Canal",
+      "tagline": "Endodontics",
+      "description": "Modern rotary endodontics and digital imaging make root canal treatment fast, precise and genuinely painless.",
+      "image": "/images/tx-rootcanal.jpg",
+      "price": "₹4,500",
+      "duration": "2 visits",
+      "popular": false
+    },
+    {
+      "id": "pediatric",
+      "icon": "smile",
+      "name": "Children's Dentistry",
+      "tagline": "Pediatric Care",
+      "description": "Gentle, playful check-ups that build healthy habits for life — your child's comfort is always our priority.",
+      "image": "/images/tx-pediatric.svg",
+      "price": "₹499",
+      "duration": "30 min",
+      "popular": false
+    },
+    {
+      "id": "checkup",
+      "icon": "toothCheck",
+      "name": "Checkup & Cleaning",
+      "tagline": "Preventive Care",
+      "description": "A complete preventive check-up with digital X-rays, scaling and polishing to keep your smile healthy all year round.",
+      "image": "/images/tx-checkup.svg",
+      "price": "₹799",
+      "duration": "45 min",
+      "popular": false
+    }
+  ],
+  "why": [
+    {
+      "icon": "stethoscope",
+      "title": "Specialist Doctors",
+      "text": "Every treatment is delivered by MDS-qualified specialists with years of focused experience."
+    },
+    {
+      "icon": "monitor",
+      "title": "Advanced Technology",
+      "text": "3D imaging, intraoral scanners and laser dentistry for precise, minimally invasive care."
+    },
+    {
+      "icon": "pulse",
+      "title": "Painless Dentistry",
+      "text": "Gentle techniques and modern anaesthesia make even complex treatments comfortable."
+    },
+    {
+      "icon": "droplet",
+      "title": "Strict Sterilization",
+      "text": "Hospital-grade sterilization protocols for every instrument, for every single patient."
+    },
+    {
+      "icon": "tag",
+      "title": "Transparent Pricing",
+      "text": "Clear estimates before treatment begins. No surprises, no hidden charges — ever."
+    },
+    {
+      "icon": "heartPulse",
+      "title": "Personalized Care",
+      "text": "Treatment plans tailored to your smile, your budget and your comfort level."
+    }
+  ],
+  "doctors": [
+    {
+      "id": "aarthi",
+      "name": "Dr. Aarthi Raman",
+      "role": "Chief Orthodontist",
+      "qualifications": "BDS, MDS — Orthodontics & Dentofacial Orthopaedics",
+      "experience": "12+ years",
+      "image": "/images/doctor-aarthi.jpg",
+      "specialties": ["Clear Aligners", "Braces"],
+      "bio": "Founding orthodontist of XYZ Clinic, known for meticulous smile planning and a gentle, patient-first approach."
+    },
+    {
+      "id": "karthik",
+      "name": "Dr. Karthik Subramanian",
+      "role": "Lead Implantologist",
+      "qualifications": "BDS, MDS — Oral & Maxillofacial Implantology",
+      "experience": "15+ years",
+      "image": "/images/doctor-karthik.jpg",
+      "specialties": ["Dental Implants", "Bone Grafting"],
+      "bio": "Has placed over 3,000 implants using fully guided 3D surgery. Specialises in full-mouth rehabilitation."
+    },
+    {
+      "id": "priya",
+      "name": "Dr. Priya Nair",
+      "role": "Cosmetic Dentist",
+      "qualifications": "BDS — Cosmetic & Aesthetic Dentistry",
+      "experience": "8+ years",
+      "image": "/images/doctor-priya.jpg",
+      "specialties": ["Veneers", "Smile Design"],
+      "bio": "Our smile-design specialist, crafting natural-looking results that feel effortlessly you."
+    },
+    {
+      "id": "sanjay",
+      "name": "Dr. Sanjay Menon",
+      "role": "Endodontist",
+      "qualifications": "BDS, MDS — Conservative Dentistry & Endodontics",
+      "experience": "10+ years",
+      "image": "/images/doctor-sanjay.jpg",
+      "specialties": ["Root Canal", "Restorations"],
+      "bio": "Dedicated to painless, single-visit root canals using rotary endodontics and digital microscopes."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "R. Lakshmi",
+      "treatment": "Teeth Whitening",
+      "rating": 5,
+      "text": "I was nervous about visiting a dentist after years of avoiding check-ups. The team at XYZ Clinic made me feel completely at ease — and my whitening results are simply stunning. Best decision I've made for myself.",
+      "avatar": ""
+    },
+    {
+      "name": "Mohammed Faisal",
+      "treatment": "Dental Implants",
+      "rating": 5,
+      "text": "After losing a tooth in an accident, I thought I'd have to live with it. Dr. Karthik placed my implant with zero pain, and it looks and feels completely natural. World-class care right here in Puducherry.",
+      "avatar": ""
+    },
+    {
+      "name": "Ananya Sharma",
+      "treatment": "Clear Aligners",
+      "rating": 5,
+      "text": "My aligner journey was smoother than I ever expected. Every appointment started on time, my plan was explained clearly, and the progress photos speak for themselves. My smile is finally the one I always wanted.",
+      "avatar": ""
+    },
+    {
+      "name": "Joseph Mathew",
+      "treatment": "Painless Root Canal",
+      "rating": 5,
+      "text": "I walked in expecting the worst — I'd heard root canals are terrifying. It was over before I knew it, completely painless. The clinic is spotless, modern and the staff are wonderful.",
+      "avatar": ""
+    },
+    {
+      "name": "Divya Krishnan",
+      "treatment": "Children's Dentistry",
+      "rating": 5,
+      "text": "My 6-year-old actually asks when she can go to the dentist again! The pediatric team is so patient and gentle. As a parent, that peace of mind is priceless.",
+      "avatar": ""
+    },
+    {
+      "name": "Arjun Reddy",
+      "treatment": "Checkup & Cleaning",
+      "rating": 5,
+      "text": "Clean, transparent and genuinely caring. They found an issue early, explained my options honestly and never pushed unnecessary treatment. This is how healthcare should be.",
+      "avatar": ""
+    }
+  ],
+  "cta": {
+    "title": "Ready for a Healthier, More Confident Smile?",
+    "text": "Book your consultation today — our care team will confirm your appointment on WhatsApp within minutes during clinic hours.",
+    "buttonLabel": "Book an Appointment",
+    "note": "Free first consultation • EMI options available"
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Visit Us — We'd Love to Meet You",
+    "subtitle": "Drop by for a coffee and a tour of the clinic, or simply call us — we're happy to answer any questions.",
+    "directionsLabel": "Get Directions"
+  },
+  "footer": {
+    "aboutText": "XYZ Clinic is Puducherry's home for premium, technology-driven dental care — where specialist doctors, modern facilities and genuine warmth come together for your smile.",
+    "copyrightSuffix": "All rights reserved."
+  }
+}

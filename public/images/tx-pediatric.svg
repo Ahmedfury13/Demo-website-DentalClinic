@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Children's dentistry">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E5A5E" />
+      <stop offset="1" stop-color="#08393C" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="rgba(255,255,255,0.14)" />
+      <stop offset="1" stop-color="rgba(255,255,255,0)" />
+    </radialGradient>
+  </defs>
+  <rect width="900" height="675" fill="url(#bg)" />
+  <rect width="900" height="675" fill="url(#glow)" />
+  <g fill="rgba(255,255,255,0.07)">
+    <circle cx="140" cy="120" r="6" />
+    <circle cx="760" cy="90" r="4" />
+    <circle cx="790" cy="560" r="6" />
+    <circle cx="110" cy="560" r="4" />
+    <circle cx="450" cy="60" r="3" />
+  </g>
+  <g transform="translate(450 330)">
+    <path d="M-110 -190c-52 0-90 40-90 96 0 54-24 70-38 84-34 38-42 94-14 133 23 32 52 42 77 34 27-8 43-34 54-58 7-16 14-25 30-25s23 9 30 25c11 24 27 50 54 58 25 8 54-2 77-34 28-39 20-95-14-133-14-14-38-30-38-84 0-56-38-96-90-96z" fill="none" stroke="#fff" stroke-width="26" stroke-linejoin="round" />
+    <circle cx="-34" cy="-95" r="11" fill="#fff" />
+    <circle cx="34" cy="-95" r="11" fill="#fff" />
+    <path d="M-52 -48q52 40 104 0" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" />
+  </g>
+  <g fill="#C2A05E">
+    <path d="M150 210l7 17 17 7-17 7-7 17-7-17-17-7 17-7z" />
+    <path d="M760 300l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" />
+    <path d="M700 180l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" />
+  </g>
+</svg>
