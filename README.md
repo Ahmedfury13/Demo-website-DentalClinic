@@ -81,7 +81,7 @@ Everything is plain JSON — change a value, refresh, done.
 // src/data/siteConfig.json
 {
   "clinic": {
-    "name": "XYZ Clinic",
+    "name": "Perfect Smile",
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",   // ← country code + number, digits only
     "email": "care@xyzclinic.com",
