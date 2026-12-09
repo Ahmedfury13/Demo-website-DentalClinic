@@ -1,9 +1,9 @@
 {
-  "name": "xyz-clinic",
+  "name": "Perfect Smile clinic",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Premium dental clinic website — XYZ Clinic. Content-driven React frontend with admin-editable JSON data.",
+  "description": "Premium dental clinic website — Perfect Smile Clinic. Content-driven React frontend with admin-editable JSON data.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
